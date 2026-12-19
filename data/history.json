@@ -256,36 +256,67 @@
       "error": "",
       "error_details": "",
       "dry_run": false
+    },
+    {
+      "id": "card_20261219_132810_60c1",
+      "run_id": "run_20261219_132647_bb43",
+      "action": "tick",
+      "status": "posted",
+      "date": "2026-12-19",
+      "slot": "slot_1830",
+      "slot_key": "2026-12-19:slot_1830",
+      "mode": "auto",
+      "created_at": "2026-12-19T13:29:49Z",
+      "posted_at": "2026-12-19T13:30:13Z",
+      "headline": "Wix refunded my com domain transfer, locked my account, and now claims",
+      "description": "412 points and 87 comments on Hacker News",
+      "caption": "Wix refunded my com domain transfer, locked my account, and now claims\n\n412 points and 87 comments on Hacker News\n\n#technews #ai #technology #innovation #future #tech #digital #news #today #brief\n\nPhoto: Aldiyar on Unsplash",
+      "category": "tech_ai",
+      "category_label": "Tech & AI",
+      "style": 4,
+      "style_name": "Bold Poster",
+      "story_title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "story_url": "https://news.ycombinator.com/item?id=50962809",
+      "story_source": "Hacker News",
+      "provider": "rule-based",
+      "provider_label": "Rule-based editor",
+      "provider_log": "nvidia: invalid output (style must be between 1 and 20), opencode: HTTP 429, groq: HTTP 404, rule-based: ok",
+      "design_provider": "fallback",
+      "design_provider_label": "Fallback template",
+      "design_log": "nvidia: timeout, opencode: HTTP 429, groq: HTTP 404, fallback template",
+      "image_source": "unsplash",
+      "image_credit": "Context image · Photo by Aldiyar / Unsplash",
+      "image_caption_credit": "Photo: Aldiyar on Unsplash",
+      "image_photo_id": "LbMpHvKkbQg",
+      "image_photographer": "Aldiyar",
+      "image_license": "Unsplash License",
+      "image_query": "server room",
+      "image_log": "article: disabled, unsplash: ok",
+      "png": "card_20261219_132810_60c1.png",
+      "jpg": "card_20261219_132810_60c1.jpg",
+      "instagram_url": "https://www.instagram.com/p/DhIcGTkM0al/",
+      "error": "",
+      "error_details": "",
+      "dry_run": false,
+      "session_refreshed": false
     }
   ],
   "used_photos": [
     {
       "provider": "unsplash",
-      "id": "LbMpHvKkbQg",
-      "credit": "Photo by Aldiyar / Unsplash",
-      "used_at": "2026-11-14T09:42:24Z"
-    },
-    {
-      "provider": "unsplash",
-      "id": "JkaKy_77wF8",
-      "credit": "Photo by NASA / Unsplash",
-      "used_at": "2026-11-14T13:38:04Z"
-    },
-    {
-      "provider": "unsplash",
-      "id": "knUZi7dzb58",
-      "credit": "Photo by Sammyayot254 / Unsplash",
-      "used_at": "2026-11-16T10:25:08Z"
-    },
-    {
-      "provider": "unsplash",
       "id": "Vtl6cOhO87Y",
       "credit": "Photo by Shea Rouda / Unsplash",
       "used_at": "2026-11-27T07:51:05Z"
+    },
+    {
+      "provider": "unsplash",
+      "id": "LbMpHvKkbQg",
+      "credit": "Photo by Aldiyar / Unsplash",
+      "used_at": "2026-12-19T13:29:49Z"
     }
   ],
   "meta": {
-    "last_style": 6,
-    "last_run": "2026-11-27T07:54:36Z"
+    "last_style": 4,
+    "last_run": "2026-12-19T13:29:49Z"
   }
 }
